@@ -1,7 +1,9 @@
 #include<bits/stdc++.h>
 using namespace std;
+
 // BruteForce Solution
-/*void LeftRotate(int arr[],int n,int d){
+
+void LeftRotate(int arr[],int n,int d){
     d = d%n;
     int temp[d];
     for(int i  = 0; i<n ; i++){
@@ -32,9 +34,6 @@ int main(){
     }
     return 0;
 }
-    */
-
-
 // optimal solution
 
 #include<bits/stdc++.h>
