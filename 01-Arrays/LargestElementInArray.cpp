@@ -12,8 +12,6 @@ int largestelement(vector<int> &arr,int n){
 int main() {
     vector<int> arr = {10, 5, 20, 8, 15};
     int n = arr.size();
-
     cout << "Largest element: " << largestelement(arr, n);
-
     return 0;
 }

@@ -34,10 +34,9 @@ The repository is organized by topic to make learning and problem-solving easier
 | 09  | Binary Search Trees        |
 | 10  | Heaps and Priority Queues  |
 | 11  | Hashing                    |
-| 12  | Greedy Algorithms          |
-| 13  | Graphs                     |
-| 14  | Dynamic Programming        |
-| 15  | Tries                      |
+| 12  | Graphs                     |
+| 13  | Dynamic Programming        |
+                  
 
 ## Problem-Solving Approach
 
